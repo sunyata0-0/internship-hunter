@@ -89,29 +89,12 @@ def body_french(contact_salutation: str, company_name: str, company_short_desc: 
     return f"""\
 Bonjour {salut},
 
-Je me permets de vous contacter dans le cadre de ma recherche d'un stage d'été. \
-Je suis étudiant en 1ère année du cycle ingénieur à l'ENSA Agadir, spécialité \
-Data Science, Big Data et Intelligence Artificielle.
+    message
 
 {desc_line} \
-Je serais ravi de pouvoir contribuer à vos projets tout en développant mes \
-compétences au sein de votre équipe.
 
-Mon profil technique inclut : Python, C, R, Java, NumPy, OpenCV, scikit-learn, \
-Arduino, ESP32, Raspberry Pi, et des notions de développement web (Node.js, HTML/JS). \
-J'ai participé à plusieurs hackathons et compétitions de robotique, notamment en tant \
-qu'organisateur et compétiteur au South Robotics Gathering 2025, et j'ai développé \
-des projets intégrant des LLMs (Llama 3.2, Claude API) dans des systèmes embarqués.
+    message
 
-Vous trouverez en pièce jointe mon CV ainsi que ma demande de stage officielle. \
-Je reste disponible pour tout échange complémentaire.
-
-Cordialement,
-Mahdi Benhamadi
-Étudiant Ingénieur — ENSA Agadir | SDBDIA
-+212 625 321 585
-notmahdi2@gmail.com
-https://sunyata0-0.github.io/carte-personnelle/
 """
 
 def body_english(contact_salutation: str, company_name: str, company_short_desc: str) -> str:
@@ -124,28 +107,12 @@ def body_english(contact_salutation: str, company_name: str, company_short_desc:
     return f"""\
 Dear {salut},
 
-I am reaching out regarding a summer internship opportunity. I am a 1st-year \
-engineering student at ENSA Agadir, specializing in Data Science, Big Data, \
-and Artificial Intelligence.
+    message
 
 {desc_line} \
-I would be glad to contribute to your projects while growing my skills within \
-your team.
 
-My technical background includes: Python, C, R, Java, NumPy, OpenCV, scikit-learn, \
-Arduino, ESP32, Raspberry Pi, and web development (Node.js, HTML/JS). I have \
-competed in and co-organized multiple hackathons and robotics events, and have \
-built projects integrating LLMs (Llama 3.2, Claude API) into embedded systems.
+    message
 
-Please find attached my CV and official internship request letter. \
-I am available for any further discussion at your convenience.
-
-Best regards,
-Mahdi Benhamadi
-Engineering Student — ENSA Agadir | SDBDIA
-+212 625 321 585
-notmahdi2@gmail.com
-https://sunyata0-0.github.io/carte-personnelle/
 """
 
 # ── EMAIL BUILDER ─────────────────────────────────────────────────
